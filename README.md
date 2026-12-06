@@ -1,23 +1,101 @@
-# 👋 Hi, I’m Nicolas Melaerts  
+# 👋 Hi, I'm Nicolas Melaerts
 
-🎓 I’m currently a Master 1 Computer Science student at UMons 🇧🇪  
-🎓 I completed my Bachelor’s degree at Université Libre de Bruxelles (ULB) 🇧🇪  
-🌍 Passionate about artificial intelligence, deep learning, and computer vision  
-🔍 I’m looking for an internship abroad focused on research or development in these fields  
-💡 I’m particularly interested in applying deep learning to solve real-world problems  
-📚 Currently improving my English and communication skills  
+**AI Engineer | Full Stack Developer** 🇧🇪
 
-📫 Feel free to contact me at: nicolas.melaerts@student.umons.ac.be  
+🎓 Master's Degree in Computer Science from **UMons**, graduated *with Great Distinction*  
+🎓 Bachelor's Degree in Computer Science from **Université libre de Bruxelles (ULB)**
 
----  
+🚀 Currently working at **Horizon Énergie** as an AI & Full Stack Developer, designing and building intelligent applications that combine artificial intelligence, modern web technologies, and practical business solutions.
 
-# 👋 Bonjour, je suis Nicolas Melaerts  
+### 🧠 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Computer Vision
+- Generative AI & Natural Language Processing
+- Full Stack Web Development
+- AI-powered Applications & Automation
+- Software Architecture & Optimization
 
-🎓 Actuellement étudiant en Master 1 en Informatique à l'UMons 🇧🇪  
-🎓 Titulaire d'un bachelier en informatique de l'Université Libre de Bruxelles (ULB) 🇧🇪  
-🌍 Passionné par l'intelligence artificielle, le deep learning et la vision par ordinateur  
-🔍 À la recherche d'un stage à l'étranger dans le domaine de la recherche ou du développement  
-💡 Je suis particulièrement intéressé par l'application du deep learning à des problématiques réelles  
-📚 Actuellement en train d'améliorer mes compétences en anglais et en communication  
+### 🛠️ Technical Skills
 
-📫 N'hésitez pas à me contacter : nicolas.melaerts@student.umons.ac.be  
+**Programming Languages**
+- Python, C/C++, Java
+- JavaScript / TypeScript
+- PHP, Bash
+
+**Web Development & 3D**
+- Next.js, React, Three.js
+- Leaflet, HTML5, CSS3
+- REST APIs, Webhooks
+
+**Artificial Intelligence & Machine Learning**
+- TensorFlow, PyTorch, OpenCV
+- Deep Learning, Computer Vision, NLP
+- Jupyter Notebook
+
+**Tools & DevOps**
+- Git, GitHub, Docker
+- CI/CD, SQLite, Linux
+- LaTeX, Visual Studio Code
+
+### 🌍 About Me
+
+Passionate about technology and innovation, I enjoy tackling challenging problems and turning ideas into practical solutions. I'm particularly interested in bridging the gap between artificial intelligence and software engineering to build useful, intelligent products.
+
+Always learning, experimenting, and building.
+
+### 📫 Get in Touch
+
+- **Email:** [Nicolas.melaerts@icloud.com](mailto:Nicolas.melaerts@icloud.com)
+- **GitHub:** [github.com/NicolasMelaerts](https://github.com/NicolasMelaerts)
+
+---
+
+# 👋 Bonjour, je suis Nicolas Melaerts
+
+**Ingénieur IA | Développeur Full Stack** 🇧🇪
+
+🎓 Master en Informatique à l'**UMons**, diplômé avec grande distinction  
+🎓 Bachelier en Informatique de l'**Université libre de Bruxelles (ULB)**
+
+🚀 Je travaille actuellement chez **Horizon Énergie** en tant que développeur IA & Full Stack. Je conçois et développe des applications intelligentes combinant intelligence artificielle, technologies web modernes et solutions concrètes pour les entreprises.
+
+### 🧠 Domaines d'intérêt
+- Intelligence artificielle & Machine Learning
+- Deep Learning & Vision par ordinateur
+- IA générative & Traitement automatique du langage
+- Développement Web Full Stack
+- Applications intelligentes & Automatisation
+- Architecture logicielle & Optimisation
+
+### 🛠️ Compétences techniques
+
+**Langages de programmation**
+- Python, C/C++, Java
+- JavaScript / TypeScript
+- PHP, Bash
+
+**Développement Web & 3D**
+- Next.js, React, Three.js
+- Leaflet, HTML5, CSS3
+- API REST, Webhooks
+
+**Intelligence artificielle & Machine Learning**
+- TensorFlow, PyTorch, OpenCV
+- Deep Learning, Vision par ordinateur, NLP
+- Jupyter Notebook
+
+**Outils & DevOps**
+- Git, GitHub, Docker
+- CI/CD, SQLite, Linux
+- LaTeX, Visual Studio Code
+
+### 🌍 À propos
+
+Passionné par les nouvelles technologies et l'innovation, j'aime relever des défis techniques et transformer des idées en solutions concrètes. Je m'intéresse particulièrement à la convergence entre intelligence artificielle et ingénierie logicielle afin de concevoir des applications intelligentes et utiles.
+
+Toujours curieux d'apprendre, d'expérimenter et de construire de nouveaux projets.
+
+### 📫 Me contacter
+
+- **Email :** [Nicolas.melaerts@icloud.com](mailto:Nicolas.melaerts@icloud.com)
+- **GitHub :** [github.com/NicolasMelaerts](https://github.com/NicolasMelaerts)
